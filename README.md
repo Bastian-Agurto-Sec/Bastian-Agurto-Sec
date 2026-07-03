@@ -37,5 +37,5 @@ Python-based tool for analyzing logs and .pcap files to support basic SOC invest
 
 ## 📫 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/bastian-agurto-0aa75637b](http://www.linkedin.com/in/bastian-agurto-0aa75637b)
+* LinkedIn: [www.linkedin.com/in/bastian-agurto](http://www.linkedin.com/in/bastian-agurto)
 
